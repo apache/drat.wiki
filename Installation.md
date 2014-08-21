@@ -8,6 +8,7 @@ First, set the `DRAT_HOME` (e.g. `~/drat/deploy`), `JAVA_HOME` (e.g. `readlink -
 4. `git clone https://github.com/chrismattmann/drat.git .`
 5. `mvn install`
 6. `tar -C ../deploy/ -xvzf distribution/target/dms-distribution-0.1-bin.tar.gz`
+7. See the wiki on [how to run DRAT](https://github.com/chrismattmann/drat/wiki/How-to-Run).  
 
 Useful Environment Variables
 ===
