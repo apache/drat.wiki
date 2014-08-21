@@ -17,12 +17,12 @@ Notes,Binaries,Archives,Standards,Apache,Generated,Unknown
 
 These are the counts of each type of file, categorized by what licenses they are:
 
-```
-Binaries - it's a binary file, no license
-Notes - it's a notes file
-Archives - it's a tar/zip/etc archive, no license
-Standards - it's one of the OSI approved licenses that isn't ALv2, so e.g., BSD, MIT, LGPL, etc.
-Generated - these are generated files (either source or binary)
-Apache - apache licensed files
-Unknown - non discernible license
-```
+| Category  | Description |
+|:----------|:------------|
+| Binaries  | Binary file, no license |
+| Notes     | Notes file |
+| Archives  | A tar/zip/etc archive, no license |
+| Standards | One of the OSI approved licenses that isn't ALv2, so e.g., BSD, MIT, LGPL, etc. |
+| Generated | Generated files (either source or binary) |
+| Apache    | Apache licensed files |
+| Unknown   | Non-discernible license |
