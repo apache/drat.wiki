@@ -1,0 +1,28 @@
+DRAT UIs are accessible at:
+
+`http://localhost:8080/opsui/` - main cockpit, [Apache OODT OPSUI](https://cwiki.apache.org/confluence/display/OODT/Quick+Start+for+PCS+OPSUI)  
+`http://localhost:8080/solr/` - [Solr4 Admin UI](https://cwiki.apache.org/confluence/display/solr/Overview+of+the+Solr+Admin+UI)
+
+DRAT publishes its analyzed aggregated RAT logs to:
+
+`$DRAT_HOME/data/archive/rataggregate/*.csv`
+
+These look like e.g.
+
+```
+cat *.csv
+Notes,Binaries,Archives,Standards,Apache,Generated,Unknown
+0,2,0,530,497,0,33
+```
+
+These are the counts of each type of file, categorized by what licenses they are:
+
+```
+Binaries - it's a binary file, no license
+Notes - it's a notes file
+Archives - it's a tar/zip/etc archive, no license
+Standards - it's one of the OSI approved licenses that isn't ALv2, so e.g., BSD, MIT, LGPL, etc.
+Generated - these are generated files (either source or binary)
+Apache - apache licensed files
+Unknown - non discernible license
+```
