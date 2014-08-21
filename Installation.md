@@ -1,6 +1,12 @@
 Build
 ===
-First, set the `DRAT_HOME` (e.g. `~/drat/deploy`), `JAVA_HOME` (e.g. `readlink -f /usr/bin/java | sed "s:bin/java::"`), and `GANGLIA_URL` (e.g. `http://zipper.jpl.nasa.gov/ganglia/`) environment variables. You should also set the variables below, but they aren't mandatory. Then, you can build DRAT in a few steps, substituting `~/drat/` with your preferred install directory:
+First, set the  
+* `DRAT_HOME` (e.g. `~/drat/deploy`),  
+* `JAVA_HOME` (e.g. `readlink -f /usr/bin/java | sed "s:bin/java::"`), and  
+* `GANGLIA_URL` (e.g. `http://zipper.jpl.nasa.gov/ganglia/`)  
+environment variables. You should also set the variables below, but they aren't mandatory.
+
+Then, you can build DRAT in a few steps, substituting `~/drat/` with your preferred install directory:
 
 1. `mkdir -p ~/drat/deploy`
 2. `mkdir -p ~/drat/src`
