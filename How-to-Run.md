@@ -24,4 +24,4 @@ If you would rather run the individual commands yourself, use the manual method:
    `$DRAT_HOME/bin/drat reduce`
 
 ### Other information
-Please see `$DRAT_HOME/bin/drat` for the specifics of each command. Once finished, shut down OODT by running `$DRAT_HOME/bin/oodt stop`.
+Please see `$DRAT_HOME/bin/drat` for the specifics of each command. Once finished, shut down OODT by running `$DRAT_HOME/bin/oodt stop`. For information on how to interact with DRAT, see [this](https://github.com/chrismattmann/drat/wiki/Interacting-with-DRAT) wiki page.
