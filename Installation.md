@@ -32,4 +32,5 @@ setenv WORKFLOW_HOME $DRAT_HOME/workflow
 setenv FILEMGR_HOME $DRAT_HOME/filemgr
 setenv PGE_ROOT $DRAT_HOME/pge
 setenv PCS_HOME $DRAT_HOME/pcs
+setenv FMPROD_HOME $DRAT_HOME/tomcat/webapps/fmprod/WEB-INF/classes/
 ```
