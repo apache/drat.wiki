@@ -17,20 +17,19 @@ ___
 
 Presently, script ‘dratseq’ has two actions defined in it – run and help. 
 
-1.	**run** – This command takes two arguments:
+**run** – This command takes two arguments:
 
   * Path to a flat file containing a list of repositories to traverse. Each line in the file represents the absolute path to one source code repository containing code we wish to analyze. Eg: the entries below provide examples of paths referencing Apache Tika and Apache Nutch codebases on a local file system.
 ```
 /apacheSvn/tika
 /apacheSvn/nutch
 ```
-
   * Path to the output directory where the contents of ${DRAT_HOME}/data will be copied to, for each repository. Each folder in the output directory follow standard naming conventions i.e.
     *	Remove the first character which will always start with ‘/’
     * All ‘/’ will be replaced with ‘_’
     * And it will be appended with current timestamp in the format YYYYmmddHHMMSS (YearMonthDateHourMinuteSeconds) Example - An output directory of ‘/apacheSvn/tika’ repository can be written as apacheSvn_tika_20150919090532
 
-2.	**help** – This command takes no arguments and returns usage of the command ‘dratseq’. A sample output of the same is as below:
+**help** – This command takes no arguments and returns usage of the command ‘dratseq’. A sample output of the same is as below:
 
   Usage: dratseq [run] in order to analyze multiple repositories.
   
