@@ -30,13 +30,13 @@ Presently, script ‘dratseq’ has two actions defined in it – run and help.
     * And it will be appended with current timestamp in the format YYYYmmddHHMMSS (YearMonthDateHourMinuteSeconds) Example - An output directory of ‘/apacheSvn/tika’ repository can be written as apacheSvn_tika_20150919090532
 
 **help** – This command takes no arguments and returns usage of the command ‘dratseq’. A sample output of the same is as below:
-
+```
   Usage: dratseq [run] in order to analyze multiple repositories.
   
   run <path to list of repository URLs> <path to data directory>  | start OODT and analyze the repositories
   
   help                  | print this message
-
+```
 ___
 
 **How it Works**
