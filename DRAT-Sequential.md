@@ -25,7 +25,7 @@ Presently, script ‘dratseq’ has two actions defined in it – run and help.
 /apacheSvn/nutch
 ```
 
-  *	Path to the output directory where the contents of ${DRAT_HOME}/data will be copied to, for each repository. Each folder in the output directory follow standard naming conventions i.e.
+  * Path to the output directory where the contents of ${DRAT_HOME}/data will be copied to, for each repository. Each folder in the output directory follow standard naming conventions i.e.
     *	Remove the first character which will always start with ‘/’
     * All ‘/’ will be replaced with ‘_’
     * And it will be appended with current timestamp in the format YYYYmmddHHMMSS (YearMonthDateHourMinuteSeconds) Example - An output directory of ‘/apacheSvn/tika’ repository can be written as apacheSvn_tika_20150919090532
