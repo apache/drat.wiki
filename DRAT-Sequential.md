@@ -19,9 +19,11 @@ Presently, script ‘dratseq’ has two actions defined in it – run and help.
 
 1.	**run** – This command takes two arguments:
 
-  * Path to a file having list of repositories to traverse. Each line in the file represents one repository absolute path. Eg: Below file has path for Apache tika and nutch.
+  * Path to a flat file containing a list of repositories to traverse. Each line in the file represents the absolute path to one source code repository containing code we wish to analyze. Eg: the entries below provide examples of paths referencing Apache Tika and Apache Nutch codebases on a local file system.
+```
 /apacheSvn/tika
 /apacheSvn/nutch
+```
 
   *	Path to the output directory where the contents of ${DRAT_HOME}/data will be copied to, for each repository. Each folder in the output directory follow standard naming conventions i.e.
     *	Remove the first character which will always start with ‘/’
