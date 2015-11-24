@@ -52,20 +52,24 @@ After DRAT has finished analyzing a repository, the following requirements shoul
 
 #### Error Handling Requirements
 Proteus should expose any significant errors that occur during DRAT’s operation that are deemed:
-Severe enough to impact operation of DRAT, or harm the validity of its results
-Cause DRAT to behave in a manner unexpected by Proteus
-Cause DRAT to crash or exit unexpectedly
+* Severe enough to impact operation of DRAT, or harm the validity of its results
+* Cause DRAT to behave in a manner unexpected by Proteus
+* Cause DRAT to crash or exit unexpectedly
 These errors should be displayed to the user in a way that can allow easy debugging (give more information rather than less, e.g. an expandable box that hides information when not debugging).
 Warnings can be displayed either during DRAT’s operation (similar to the current CLI) or saved in a log that can be viewed or downloaded at the end.
-Security
+
+#### Security
 Despite being an in-browser GUI, security concerns should be minimal as the server back-end and mid-tier will not be accessible via a network connection. As such, our only current security requirement is to make sure the in-browser client is invulnerable to XSS cross-site scripting attacks. Any other security flaws should be considered inherent to DRAT or to the host machine being compromised. 
-Scalability
+
+#### Scalability
 Since Proteus is a GUI tool for transmitting and receiving data from DRAT (in lieu of the existing CLI), we do not foresee any scalability challenges in building Proteus. Proteus is designed to work from one computer (the same computer running DRAT), and should not be impacted by the distributed nature of DRAT.
 In order to lower the memory footprint of Proteus, we will pay special attention to optimizing our use of the Java Virtual Machine (including hosting the backend on the same server as DRAT instead of spinning a new instance) as well as the JavaScript/images on the Proteus front-end.
-System
+
+#### System
 Similar to the scalability concerns, Proteus should aim to limit the memory footprint required for operation in order to work optimally. This refers to practicing proper coding techniques both for Java server development (back-end and mid-tier) and JavaScript (front-end).
 Additionally, at this time we do not aim to support responsive design for the Proteus front-end, and only guarantee best visual results with a standard desktop/laptop set-up.
 Moreover, while we aim to develop in order to provide best results on all systems, the optimal environment for using Proteus will be a Mac OS running Google Chrome for the in-browser UI (however, we will make sure that Firefox, Safari, and Internet Explorer/Edge (Level 2) are also supported).
+
 ### Testing Plan
 All components of Proteus will be tested individually (with dependency injection and mocked data as necessary) and as a cohesive unit (integration and manually testing). Each lead will be responsible for developing a testing plan for their module.
 #### Back-end
