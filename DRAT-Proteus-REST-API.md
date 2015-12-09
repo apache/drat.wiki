@@ -1,5 +1,6 @@
 # Proteus Mid-tier REST API Design
 
+You can also find the API on [APIary.io](http://docs.proteus.apiary.io/#).
 ## Base endpoint:
 `/proteus`
 
