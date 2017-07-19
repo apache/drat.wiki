@@ -34,3 +34,8 @@ setenv PGE_ROOT $DRAT_HOME/pge
 setenv PCS_HOME $DRAT_HOME/pcs
 setenv FMPROD_HOME $DRAT_HOME/tomcat/webapps/fmprod/WEB-INF/classes/
 ```
+
+Runtime Requirements - If you are on a Mac
+==
+
+You will need [GNU Sed](https://www.gnu.org/software/sed/). You can install it with [Brew](http://homebrew.org/) as described [here](https://stackoverflow.com/questions/30003570/how-to-use-gnu-sed-on-mac-os-x).
