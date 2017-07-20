@@ -54,9 +54,11 @@ python dratstats.py <path to list of repository URLs> <path to output directory>
 The details are as below:
  * Path to a flat file containing a list of repositories to traverse. Each line in the file represents the absolute path to one source code repository. Eg: the entries below provide examples of paths referencing Apache Tika and Apache Nutch codebases on a local file system.
 ```
-/apacheSvn/tika
+/apacheSvn/tika 
 /apacheSvn/nutch
 ```
+A sample [repos.txt](https://github.com/chrismattmann/drat/tree/master/distribution/src/main/resources/conf/repos.txt) file is available.
+
   * Path to the output directory where the contents of ${DRAT_HOME}/data will be copied to, for each repository. Each folder in the output directory follow standard naming conventions i.e.
     * Remove the first character i.e. ‘/’
     * All ‘/’ will be replaced with ‘_’
