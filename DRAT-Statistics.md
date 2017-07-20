@@ -54,8 +54,8 @@ python dratstats.py <path to list of repository URLs> <path to output directory>
 The details are as below:
  * Path to a flat file containing a list of repositories to traverse. Each line in the file represents the absolute path to one source code repository. Eg: the entries below provide examples of paths referencing Apache Tika and Apache Nutch codebases on a local file system.
 ```
-/apacheSvn/tika 
-/apacheSvn/nutch
+/apacheSvn/tika ApacheTika http://github.com/apache/tika.git The digital babel fish.
+/apacheSvn/nutch ApacheNutch http://github.com/apache/nutch.git The open source web crawler.
 ```
 A sample [repos.txt](https://github.com/chrismattmann/drat/tree/master/distribution/src/main/resources/conf/repos.txt) file is available.
 
