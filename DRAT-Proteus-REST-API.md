@@ -49,22 +49,14 @@ You can also find the API on [APIary.io](http://docs.proteus.apiary.io/#).
 `./service/status/oodt GET`
 >Returns OODT status as an object of the form: 
 ```
-{
-	isRunning: boolean
-}
+boolean {true or false}
 ```
 
 `./service/status/drat GET`
 >Returns DRAT status as an object of the form: 
 ```
-{
-	currentState: String/Enum,
-	progress: double,
-	isRunning: boolean
-}
+String/Enum representing the current state {CRAWL, INDEX, MAP, REDUCE, RESET, IDLE}
 ```
-
->isRunning will be true when currentState is either in CRAWL, INDEX, MAP, or REDUCE. currentState is an enum of the values >CRAWL, INDEX, MAP, REDUCE (DRAT active values) or IDLE (DRAT isn’t on) or INTERRUPTED (the last DRAT process had a return >value greater than 0).
 
 `./service/status/oodt/raw GET`
 >Returns the raw JSON data from Oodt’s Health Monitor Service (output example [here](https://cwiki.apache.org/confluence/display/OODT/OODT+REST+Services#OODTRESTServices-TheOODTPCSHealthMonitorservice))
