@@ -4,7 +4,7 @@
 
 ### Start and connect to Vagrant
 ```
-git clone https://github.com/chrismattmann/drat.git
+git clone https://github.com/apache/drat.git
 cd drat
 vagrant up
 vagrant ssh
