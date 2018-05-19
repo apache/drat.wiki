@@ -28,6 +28,7 @@ setenv GANGLIA_URL http://zipper.jpl.nasa.gov/ganglia/
 setenv FILEMGR_URL http://localhost:9000
 setenv WORKFLOW_URL http://localhost:9001
 setenv RESMGR_URL http://localhost:9002
+setenv SOLR_DRAT_URL=http://localhost:8080/solr/drat
 setenv WORKFLOW_HOME $DRAT_HOME/workflow
 setenv FILEMGR_HOME $DRAT_HOME/filemgr
 setenv PGE_ROOT $DRAT_HOME/pge
