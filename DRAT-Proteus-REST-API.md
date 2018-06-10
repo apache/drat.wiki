@@ -111,3 +111,11 @@ memorySize: Number
 }]
 ```
 >ratId in this case refers to a numbering given (not guaranteed to be in-order, but a quick way of identification) to a >RatAuditTask that generates a RatLog which was parsed. unapprovedFiles is an array of Strings that list the file locations >where, for that given RatAuditTask, unapproved licenses were found to be used.
+
+##Workflow Services 
+`./workflowservice/dynamic POST`
+>Starts dynamic workflow with given tasks 
+>Request Body: 
+> {taskIds:["urn:drat:MimePartitioner"]} here property taskIds, is a list of ids.
+> Returns :
+> "OK" If every thing is fine otherwise returns the exception message.
