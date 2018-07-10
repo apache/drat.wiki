@@ -26,6 +26,7 @@ Before Begin :
     execute `npm install` (Only on first Attempt)
 
 If you have altered or modified Vue code of Proteus new Web application  
+(You need node version 8 or above)
  > execute `npm run clean`
  then `npm run build`  
 Finally build the drat from step 5.
