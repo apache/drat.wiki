@@ -52,4 +52,17 @@ setenv PGE_ROOT $DRAT_HOME/pge
 setenv PCS_HOME $DRAT_HOME/pcs
 setenv FMPROD_HOME $DRAT_HOME/tomcat/webapps/fmprod/WEB-INF/classes/
 ```
-
+Mac/Linux:
+```
+export DRAT_HOME=~/drat/deploy
+export GANGLIA_URL=http://zipper.jpl.nasa.gov/ganglia/
+export FILEMGR_URL=http://localhost:9000
+export WORKFLOW_URL=http://localhost:9001
+export RESMGR_URL=http://localhost:9002
+export SOLR_DRAT_URL=http://localhost:8080/solr/drat
+export WORKFLOW_HOME=$DRAT_HOME/workflow
+export FILEMGR_HOME=$DRAT_HOME/filemgr
+export PGE_ROOT=$DRAT_HOME/pge
+export PCS_HOME=$DRAT_HOME/pcs
+export FMPROD_HOME=$DRAT_HOME/tomcat/webapps/fmprod/WEB-INF/classes/
+```
