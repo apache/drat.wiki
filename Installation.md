@@ -6,6 +6,8 @@ First, set the
 * `GANGLIA_URL` (e.g. `http://zipper.jpl.nasa.gov/ganglia/`)  
 environment variables. You should also set the variables below, but they aren't mandatory.
 
+Ensure you have Apache Maven installed before running the build process.
+
 Then, you can build DRAT in a few steps, substituting `~/drat/` with your preferred install directory:
 
 1. `mkdir -p ~/drat/deploy`
