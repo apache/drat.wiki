@@ -54,15 +54,26 @@ setenv FMPROD_HOME $DRAT_HOME/tomcat/webapps/fmprod/WEB-INF/classes/
 ```
 Mac/Linux:
 ```
-export DRAT_HOME=~/drat/deploy
+export JAVA_HOME=<path to jvm>
+export DRAT_HOME=$HOME/drat/deploy
 export GANGLIA_URL=http://zipper.jpl.nasa.gov/ganglia/
 export FILEMGR_URL=http://localhost:9000
 export WORKFLOW_URL=http://localhost:9001
 export RESMGR_URL=http://localhost:9002
-export SOLR_DRAT_URL=http://localhost:8080/solr/drat
 export WORKFLOW_HOME=$DRAT_HOME/workflow
 export FILEMGR_HOME=$DRAT_HOME/filemgr
 export PGE_ROOT=$DRAT_HOME/pge
 export PCS_HOME=$DRAT_HOME/pcs
 export FMPROD_HOME=$DRAT_HOME/tomcat/webapps/fmprod/WEB-INF/classes/
+export PATH=$JAVA_HOME/bin:$PATH
+export SOLR_DRAT_URL=http://localhost:8080/solr/drat
+
+#####  Copy and Paste this Block into the .bashrc of your deployment user account ##########
+
+alias fmquery="java -Dorg.apache.oodt.cas.filemgr.properties=$FILEMGR_HOME/etc/filemgr.properties -Djava.ext.dirs=.$FILEMGR_HOME/lib org.apache.oodt.cas.filemgr.tools.QueryTool --url $FILEMGR_URL --lucene -query "
+
+alias fmdel="java -Dorg.apache.oodt.cas.filemgr.properties=$FILEMGR_HOME/etc/filemgr.properties -Djava.ext.dirs=$FILEMGR_URL/lib org.apache.oodt.cas.filemgr.tools.DeleteProduct --fileManagerUrl $FILEMGR_URL --read"
+
+alias metdump="java -Djava.ext.dirs=$FILEMGR_HOME/lib org.apache.oodt.cas.filemgr.tools.MetadataDumper --url $FILEMGR_URL --out . --productId "
+
 ```
