@@ -39,6 +39,7 @@ The following useful environment variables are set by RADIX but can be overwritt
 on a per DRAT install basis. Here's the default config, feel free to change/override
 in your own environment.
 
+### csh/tcsh
 ```
 setenv DRAT_HOME ~/drat/deploy
 setenv GANGLIA_URL http://zipper.jpl.nasa.gov/ganglia/
@@ -53,7 +54,8 @@ setenv PCS_HOME $DRAT_HOME/pcs
 setenv FMPROD_HOME $DRAT_HOME/tomcat/webapps/fmprod/WEB-INF/classes/
 setenv SOLR_DRAT_URL http://localhost:8080/solr/drat
 ```
-Mac/Linux:
+
+### bash
 ```
 export JAVA_HOME=<path to jvm>
 export DRAT_HOME=$HOME/drat/deploy
