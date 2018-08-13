@@ -53,6 +53,7 @@ setenv PGE_ROOT $DRAT_HOME/pge
 setenv PCS_HOME $DRAT_HOME/pcs
 setenv FMPROD_HOME $DRAT_HOME/tomcat/webapps/fmprod/WEB-INF/classes/
 setenv SOLR_DRAT_URL http://localhost:8080/solr/drat
+setenv DRAT_EXCLUDE ""
 ```
 
 ### bash
@@ -70,6 +71,7 @@ export PCS_HOME=$DRAT_HOME/pcs
 export FMPROD_HOME=$DRAT_HOME/tomcat/webapps/fmprod/WEB-INF/classes/
 export PATH=$JAVA_HOME/bin:$PATH
 export SOLR_DRAT_URL=http://localhost:8080/solr/drat
+export DRAT_EXCLUDE=""
 
 #####  Copy and Paste this Block into the .bashrc of your deployment user account ##########
 
