@@ -28,3 +28,10 @@ These are the counts of each type of file, categorized by what licenses they are
 | Generated | Generated files (either source or binary) |
 | Apache    | Apache licensed files |
 | Unknown   | Non-discernible license |
+
+## Interacting with Proteus
+
+If you want to inspect the Proteus Logs of what's going on, the following command is useful:
+
+1. Navigate to `$DRAT_HOME`
+2. `tail -f tomcat/logs/catalina.out | grep DRAT_LOG`
