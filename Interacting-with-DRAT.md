@@ -1,9 +1,9 @@
 DRAT UIs are accessible at:
 
-`http://localhost:8080/proteus-new/` - DRAT User Interface
-`http://localhost:8080/proteus/` - [REST layer for DRAT](https://github.com/apache/drat/wiki/DRAT-Proteus-REST-API)
-`http://localhost:8080/opsui/` - main cockpit, [Apache OODT OPSUI](https://cwiki.apache.org/confluence/display/OODT/Quick+Start+for+PCS+OPSUI)  
-`http://localhost:8080/solr/` - [Solr4 Admin UI](https://cwiki.apache.org/confluence/display/solr/Overview+of+the+Solr+Admin+UI)
+* `http://localhost:8080/proteus-new/` - DRAT User Interface
+* `http://localhost:8080/proteus/` - [REST layer for DRAT](https://github.com/apache/drat/wiki/DRAT-Proteus-REST-API)
+* `http://localhost:8080/opsui/` - main cockpit, [Apache OODT OPSUI](https://cwiki.apache.org/confluence/display/OODT/Quick+Start+for+PCS+OPSUI)  
+* `http://localhost:8080/solr/` - [Solr4 Admin UI](https://cwiki.apache.org/confluence/display/solr/Overview+of+the+Solr+Admin+UI)
 
 DRAT publishes its analyzed aggregated RAT logs to:
 
