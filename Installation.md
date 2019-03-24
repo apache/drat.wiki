@@ -6,6 +6,7 @@ First, set the
 * `GANGLIA_URL` (e.g. `http://zipper.jpl.nasa.gov/ganglia/`)  
 environment variables. You should also set the variables below, but they aren't mandatory.
 
+Make sure that you have Python installed, and pip, and that you've installed the `xmlrpc` and `requests` packages.
 Ensure you have [Apache Maven](https://maven.apache.org/) installed before running the build process.
 
 Then, you can build DRAT in a few steps, substituting `~/drat/` with your preferred install directory:
