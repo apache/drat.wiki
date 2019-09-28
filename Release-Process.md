@@ -2,7 +2,7 @@
 
   1. Read [the OODT Release Process](https://cwiki.apache.org/confluence/display/OODT/Release+Process). It's got plenty of tips and tricks and helps you get your environment set up and all your Apache bits configured.
   2. Make sure you have [set your useful DRAT environment variables](https://github.com/apache/drat/wiki/Installation#useful-environment-variables)
-  3. Make sure you have Maven, GPG and Java installed.
+  3. Make sure you have Maven, GPG, NodeJS (NPM) and Java installed.
 
 ## Begin Release
 
