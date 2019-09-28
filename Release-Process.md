@@ -3,6 +3,8 @@
   1. Read [the OODT Release Process](https://cwiki.apache.org/confluence/display/OODT/Release+Process). It's got plenty of tips and tricks and helps you get your environment set up and all your Apache bits configured.
   2. Make sure you have [set your useful DRAT environment variables](https://github.com/apache/drat/wiki/Installation#useful-environment-variables)
   3. Make sure you have Maven, GPG, NodeJS (NPM) and Java installed.
+  4. Make sure you have read [Apache's Nexus/Maven Publishing Guide](http://www.apache.org/dev/publishing-maven-artifacts.html#signing-up)
+  5. Once [ASF Infra Enables our Nexus Access](https://issues.apache.org/jira/browse/INFRA-19190) this step can be ignored.
 
 ## Begin Release
 
