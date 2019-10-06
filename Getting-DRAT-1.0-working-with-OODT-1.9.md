@@ -17,3 +17,5 @@ There are some issues with Apache OODT 1.9 mainly that it makes Avro the silent 
        # rpc configuration, uncomment the avro implementations to use AvroRPC
          filemgr.client=org.apache.oodt.cas.filemgr.system.rpc.XmlRpcFileManagerClientFactory
      ```
+  6. edit {filemgr|workflow|resmgr}/etc/*.properties, and make sure to select the XmlRpc version of the server in the configuration properties.
+  7. edit `workflow/lib/cas-{workflow|resource}-1.9.jar` and edit `{workflow|resource}.properties` to change the client class to the XmlRpc one
