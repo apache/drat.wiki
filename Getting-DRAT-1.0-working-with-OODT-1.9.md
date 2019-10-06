@@ -22,3 +22,5 @@ There are some issues with Apache OODT 1.9 mainly that it makes Avro the silent 
   8. since DRAT scripts were updated to use Python3, forgot to run `2to3` on `bin/dratstats.py`. So, run<br/>
      `2to3 bin/dratstats.py > out.patch`<br/>
      `patch -p0 bin/dratstats.py < out.patch`
+  9. edit `bin/drat` and its `index()` function to set the following property:<br/>
+     `    -Dfilemgr.client=org.apache.oodt.cas.filemgr.system.rpc.XmlRpcFileManagerClientFactory \`
