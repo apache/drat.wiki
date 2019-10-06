@@ -24,3 +24,4 @@ There are some issues with Apache OODT 1.9 mainly that it makes Avro the silent 
      `patch -p0 bin/dratstats.py < out.patch`
   9. edit `bin/drat` and its `index()` function to set the following property:<br/>
      `    -Dfilemgr.client=org.apache.oodt.cas.filemgr.system.rpc.XmlRpcFileManagerClientFactory \`
+ 10. replace `wmgr-client` in `workflow/bin` with `https://raw.githubusercontent.com/apache/oodt/master/mvn/archetypes/radix/src/main/resources/archetype-resources/workflow/src/main/resources/bin/wmgr-client`
