@@ -19,4 +19,6 @@ There are some issues with Apache OODT 1.9 mainly that it makes Avro the silent 
      ```
   6. edit {filemgr|workflow|resmgr}/etc/*.properties, and make sure to select the XmlRpc version of the server in the configuration properties.
   7. edit `workflow/lib/cas-{workflow|resource}-1.9.jar` and edit `{workflow|resource}.properties` to change the client class to the XmlRpc one
-  8. since DRAT scripts were updated to use Python3, forgot to run `2to3` on `bin/dratstats.py`. So, run `2to3 bin/dratstats.py`
+  8. since DRAT scripts were updated to use Python3, forgot to run `2to3` on `bin/dratstats.py`. So, run<br/>
+     `2to3 bin/dratstats.py > out.patch`<br/>
+     `patch -p0 bin/dratstats.py < out.patch`
